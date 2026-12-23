@@ -1,0 +1,10 @@
+Learning rate : 0.1
+Momentum constant : 0.9
+Training iterations : 1
+Actual error tolerance : 0.595931
+Training time : 0
+Output 0 : 0.0350301 1 : 0.0174128 Bias : 0.0585004
+Hidden 0 : 0.0479874 1 : 0.0895938 Bias : 0.0193323
+Hidden 0 : 0.082282 1 : 0.074659 Bias : 0.0808722
+Input Bias : 0.00012817
+Input Bias : 0.0563581
