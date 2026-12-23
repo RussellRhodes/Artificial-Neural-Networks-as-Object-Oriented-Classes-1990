@@ -2,7 +2,7 @@
 
 MSc Computer Studies (part time) dissertation by Russell Rhodes, Sheffield City Polytechnic, Published November 1990.
 
-The project originally created in 1990, was a very early attempt to define artificial neurons as C++ classes and built two demonstrations from them: a back propagation network that solves the XOR problem, and an Adaptive Resonance Theory (ART) network that classifies simple patterns. Read the Dissertation for full information.
+The project originally created in 1990, was a very early attempt to define artificial neurons as C++ classes and built two demonstrations from them: a back propagation network that solves the XOR problem, and an Adaptive Resonance Theory (ART) network that classifies simple patterns. Refer to the Dissertation for full information.
 
 [Read the dissertation (PDF)](docs/Artificial_Neural_Networks_as_Object_Oriented_Classes_-_Russell_Rhodes_1990.pdf) This is licensed separately under Creative Commons Attribution 4.0 International.
 
