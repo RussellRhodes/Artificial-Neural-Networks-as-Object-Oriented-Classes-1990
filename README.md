@@ -42,5 +42,5 @@ Run the programs from the `build` folder.
 
 `NUMBERS.DEF` is copied to the build folder automatically. To use the sample weights, copy `src/NUMBERS.WGT` and `src/XOR.WGT` there too.
 
-[Download the latest release](https://github.com/RussellRhodes/Artificial-Neural-Networks-as-Object-Oriented-Classes-1990/releases/latest)
+[Download Windows executables](https://github.com/RussellRhodes/Artificial-Neural-Networks-as-Object-Oriented-Classes-1990/releases/latest)
 
