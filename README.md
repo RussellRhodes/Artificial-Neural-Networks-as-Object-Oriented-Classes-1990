@@ -16,7 +16,7 @@ The project originally created in 1990, defined artificial neurons as C++ classe
 
 ## About this edition
 
-The dissertation was transcribed from photographs of the printed copy. Typing and spelling slips have been corrected and the diagrams redrawn. The 5.25" sample programs disk supplied with the printed thesis is not reproduced; the source code was recovered from the printed appendix listings.
+The dissertation was transcribed from photographs of the printed copy, poetically by AI. Typing and spelling slips have been corrected and the diagrams redrawn. The 5.25" sample programs disk supplied with the printed thesis is not reproduced; the source code was recovered from the printed appendix listings.
 
 ## Building
 
