@@ -41,3 +41,6 @@ Run the programs from the `build` folder.
 `pr_bp` was not part of the 1990 project. It was written by Claude, an AI model made by Anthropic, as an addition to the modern version.
 
 `NUMBERS.DEF` is copied to the build folder automatically. To use the sample weights, copy `src/NUMBERS.WGT` and `src/XOR.WGT` there too.
+
+[Download the latest release](https://github.com)
+
