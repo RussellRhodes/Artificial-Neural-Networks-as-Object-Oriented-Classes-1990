@@ -33,7 +33,7 @@ Linking neurons with `<=` makes a network's layout easy to read, and a modern re
 
 The evaluation is less convincing, and the age of the language does not account for this. Pattern recognition rests on a few chosen examples, the XOR findings don't state how many trials were run, and the claimed clarity of objects over arrays is not demonstrated. The ART network class also has two bugs, although neither changes the results checked.
 
-Overall, this is capable and enterprising work that turns contemporary theory into working software with a new language, with engineering stronger than its experimental evidence.
+Overall, this is an early and practical exploration of ideas that later became commonplace, rather than a new theoretical contribution. It was not the first to treat neurons as objects, as its own discussion of SLOGAN shows, but it is capable and enterprising work that turns contemporary theory into working software with a new language. Its engineering is stronger than its experimental evidence.
 
 ## Building
 
