@@ -19,7 +19,7 @@ This project originally created in 1990, was a very early attempt to define arti
 
 The dissertation was transcribed from photographs of the printed copy. Typing and spelling slips have been corrected and the diagrams redrawn. The 5.25" sample programs disk supplied with the printed thesis is not reproduced; the source code was recovered from the printed appendix listings. Poetically this was all achieved by the use by AI tools, the descendants of the very subject of the dissertation.
 
-## What Claude had to say :-)
+## What Claude had to say :blush:
 
 **Critical summary: *Artificial Neural Networks as Object-Oriented Classes* (Russell Rhodes, MSc, Sheffield City Polytechnic, 1990)**
 
