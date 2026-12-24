@@ -19,6 +19,18 @@ This project originally created in 1990, was a very early attempt to define arti
 
 The dissertation was transcribed from photographs of the printed copy. Typing and spelling slips have been corrected and the diagrams redrawn. The 5.25" sample programs disk supplied with the printed thesis is not reproduced; the source code was recovered from the printed appendix listings. Poetically this was all achieved by the use by AI tools, the descendants of the very subject of the dissertation.
 
+## What Claude had to say :-)
+
+**Critical summary: *Artificial Neural Networks as Object-Oriented Classes* (Russell Rhodes, MSc, Sheffield City Polytechnic, 1990)**
+
+This dissertation sets out to explain neural networks in plain terms and to show that artificial neurons can be modelled naturally as C++ objects. It surveys the main network models, derives back-propagation and Adaptive Resonance Theory (ART) classes from a common neuron base class, and demonstrates them on the XOR problem and on recognising digits drawn on a 3 × 5 grid.
+
+Its strength is the design and implementation. The class structure is clear, linking neurons with `<=` makes a network's layout easy to read, and both demonstration programs show the intended behaviour. A modern re-run of the logic supports the XOR weights, the general learning-rate trend and the pattern categories tested. The author is also candid about compiler limitations, sensitivity to training order and the weakness of his speed comparison.
+
+The evaluation is less convincing. Pattern recognition rests on a few chosen examples with no success rate or baseline, and the XOR findings don't state how many trials were run. The claimed clarity of an object-oriented approach over arrays is argued but not demonstrated side by side. The ART network class also has two bugs, in its handling of the vigilance setting and of repeat searches, although neither changes the results checked.
+
+Overall, it is a capable and practical piece of work whose engineering is stronger than its experimental evidence.
+
 ## Building
 
 You need Windows, a MinGW-w64 GCC toolchain and CMake 3.15 or later. From the repository folder:
