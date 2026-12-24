@@ -25,11 +25,15 @@ The dissertation was transcribed from photographs of the printed copy. Typing an
 
 This dissertation sets out to explain neural networks in plain terms and to show that artificial neurons can be modelled naturally as C++ objects. It surveys the main network models, derives back-propagation and Adaptive Resonance Theory (ART) classes from a common neuron base class, and demonstrates them on the XOR problem and on recognising digits drawn on a 3 × 5 grid.
 
-Its strength is the design and implementation. The class structure is clear, linking neurons with `<=` makes a network's layout easy to read, and both demonstration programs show the intended behaviour. A modern re-run of the logic supports the XOR weights, the general learning-rate trend and the pattern categories tested. The author is also candid about compiler limitations, sensitivity to training order and the weakness of his speed comparison.
+The work should be judged in the context of its tools. C++ was then a young language, first released commercially in 1985 and not standardised until 1998. The author taught himself C++ as part of the project, using an early Zortech compiler that lacked multiple inheritance and did not properly enforce access protection. Against that background, his use of inheritance, virtual functions and operator overloading is ambitious and largely successful.
 
-The evaluation is less convincing. Pattern recognition rests on a few chosen examples with no success rate or baseline, and the XOR findings don't state how many trials were run. The claimed clarity of an object-oriented approach over arrays is argued but not demonstrated side by side. The ART network class also has two bugs, in its handling of the vigilance setting and of repeat searches, although neither changes the results checked.
+The survey reflects the theory of its time well, though its depth is uneven: back-propagation and ART are properly explained, while other models are only sketched. The implementations are largely faithful. Back-propagation includes bias and momentum but substitutes a shifted tanh for the logistic function and transforms values at the input neurons. ART follows the binary ART1 rules, though the search after a reset departs from the described algorithm.
 
-Overall, it is a capable and practical piece of work whose engineering is stronger than its experimental evidence.
+Linking neurons with `<=` makes a network's layout easy to read, and a modern re-run of the logic supports the XOR weights, the general learning-rate trend and the pattern categories tested. The shared base class handles connections well, but learning remains specific to each model, a limit that deserved more discussion.
+
+The evaluation is less convincing, and the age of the language does not account for this. Pattern recognition rests on a few chosen examples, the XOR findings don't state how many trials were run, and the claimed clarity of objects over arrays is not demonstrated. The ART network class also has two bugs, although neither changes the results checked.
+
+Overall, this is capable and enterprising work that turns contemporary theory into working software with a new language, with engineering stronger than its experimental evidence.
 
 ## Building
 
