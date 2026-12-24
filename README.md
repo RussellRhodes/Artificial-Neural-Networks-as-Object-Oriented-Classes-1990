@@ -15,7 +15,7 @@ This project originally created in 1990, was a very early attempt to define arti
 | `src-original/` | The 1990 source files |
 | `src/` | Modern version of the code for Windows |
 
-## About this transcription
+## About the transcription
 
 The dissertation was transcribed from photographs of the printed copy. Typing and spelling slips have been corrected and the diagrams redrawn. The 5.25" sample programs disk supplied with the printed thesis is not reproduced; the source code was recovered from the printed appendix listings. Poetically this was all achieved by the use by AI tools, the descendants of the very subject of the dissertation.
 
