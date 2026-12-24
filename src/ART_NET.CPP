@@ -205,10 +205,19 @@ short ART_Network::activate(double input_vector[], double vigilance_value)
                     d += input_vector[i];
                     }
 
-                if (n/d >= vigilance_factor)
+                if (n/d >= vigilance_value)
                     search = false;
                 else
+                    {
                     output_layer[winning_neuron]->reset();
+
+                        // restore input to comparison layer for next search
+
+                    gain_1 = 1.0;
+
+                    for (i = 0 ; i < no_of_input_components ; i++)
+                        input_layer[i].activate();
+                    }
                 }
 
             } while (search && winning_neuron != NO_MATCH_FOUND);
